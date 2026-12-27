@@ -9,7 +9,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/seungminnam/palletizer-102",
   "description": "Palletizes boxes with a robot arm: picks each box and stacks it on a pallet.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
